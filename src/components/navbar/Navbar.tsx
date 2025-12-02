@@ -2,7 +2,6 @@ import { MagnifyingGlassIcon, ShoppingCartIcon, UserIcon } from "@phosphor-icons
 import { Link } from "react-router-dom"
 
 
-
 function Navbar() {
     return (
         <>
@@ -10,7 +9,7 @@ function Navbar() {
 
                 <div className="container flex justify-between text-lg">
 
-                    <Link to="/">
+                    <Link to="/home">
                     <div className="flex items-center">
                         <img src='https://ik.imagekit.io/lefcc/Farmacia%20-%20Front/cruzFarm.png' alt="Logo farmacia" className='w-35'/>
                         </div>
