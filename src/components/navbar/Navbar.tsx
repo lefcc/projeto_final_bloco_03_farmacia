@@ -26,8 +26,8 @@ function Navbar() {
                     </div>
 
                     <div className=" text-white flex items-center gap-3">
-                        <Link to='' className='hover:underline'>Categorias</Link>
-                        <Link to='' className='hover:underline'>Cadastrar Categoria</Link>
+                        <Link to='/categorias' className='hover:underline'>Categorias</Link>
+                        <Link to='/cadastrarcategoria' className='hover:underline'>Cadastrar Categoria</Link>
                     </div>
 
                     <div className="flex items-center gap-4">
